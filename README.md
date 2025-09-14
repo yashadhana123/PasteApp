@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Here’s a complete rewrite of the `README.md` file for your React + Vite project with Tailwind CSS installation and details about the packages used:
 
 ---
@@ -190,3 +191,6 @@ export default {
 This template sets up a React project with Vite, ESLint, Tailwind CSS, and Redux Toolkit for state management. With this setup, you can quickly start building modern, scalable web applications. Feel free to customize it further according to your project requirements!
 
 ---
+=======
+# PasteApp
+>>>>>>> 4be833a14b866c48523dbdec7561a71353ecd73e
